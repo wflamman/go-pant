@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Pant</title>
+<html lang="en"><head><meta charset="utf-8"><title>GO-Pant</title>
 <style>
 html,body{margin:0;height:100%;overflow:hidden;background:#000;font:15px Inter,"Segoe UI",system-ui,sans-serif;color:#fff}
 canvas{display:block}#cv,body>canvas{width:100vw;height:100vh;cursor:grab}
@@ -263,7 +263,7 @@ function play(){mode="play";ac=ac||new AudioContext();$("menu").hidden=true;$("p
  hud()}
 function menu(page="main"){
  if(mode=="shop")shop(false);mode="menu";keys={};$("menu").hidden=false;
- const p=$("panel");p.innerHTML=page=="main"?"<h1>PANT</h1><small>One bag. One town. Every can counts.</small>":"<h2>Settings</h2>";replay(p,"");
+ const p=$("panel");p.innerHTML=page=="main"?"<h1>GO-Pant</h1><small>One bag. One town. Every can counts.</small>":"<h2>Settings</h2>";replay(p,"");
  const btn=(t,f,c)=>{const b=document.createElement("button");b.textContent=t;b.className=c||"";b.onclick=f;p.append(b)};
  if(page=="main"){btn("Play",play,"main");btn("Settings",()=>menu("settings"));return}
  for(const[k,label,min,max,step]of[["vol","Sound volume",0,1,.1],["q","Render quality",.5,1,.1]]){
