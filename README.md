@@ -1,8 +1,12 @@
-# Pant
+# GO-Pant
 
-**You're broke in a Swedish town, and your only income is what other people throw away.** Pant is a first-person browser game about collecting cans and bottles, feeding them into the reverse vending machine and building your way up from one torn IKEA bag.
+## ▶️ [Play GO-Pant here](https://wflamman.github.io/go-pant/)
 
-![Pant](screenshot.png)
+Runs in your desktop browser. Nothing to install.
+
+**You're broke in a Swedish town, and your only income is what other people throw away.** GO-Pant is a first-person browser game about collecting cans and bottles, feeding them into the reverse vending machine and building your way up from one torn IKEA bag.
+
+[![GO-Pant](screenshot.png)](https://wflamman.github.io/go-pant/)
 
 ## How it works
 
@@ -31,6 +35,6 @@ The **Pant Legend** is after the same bottles. He's slower than you, but he does
 | Insert at the machine | Space |
 | Shop / menu | B / Esc |
 
-## Run it
-
+## Host it yourself
+ 
 It's a single `index.html` for desktop browsers. It loads three.js from cdnjs, so you need an internet connection. To host it, push the files to a GitHub repository and enable GitHub Pages under **Settings → Pages**. Progress is saved in your browser.
