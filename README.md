@@ -6,7 +6,7 @@ Runs in your desktop browser. Nothing to install.
 
 **You're broke in a Swedish town, and your only income is what other people throw away.** GO-Pant is a first-person browser game about collecting cans and bottles, feeding them into the reverse vending machine and building your way up from one torn IKEA bag.
 
-[![GO-Pant](screenshot.png)](https://YOUR-USERNAME.github.io/go-pant/)
+[![GO-Pant](screenshot-go-pant.png)](https://YOUR-USERNAME.github.io/go-pant/)
 
 ## How it works
 
