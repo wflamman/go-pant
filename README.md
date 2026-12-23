@@ -24,6 +24,10 @@ Runs in your desktop browser. Nothing to install.
 
 The **Pant Legend** is after the same bottles. He's slower than you, but he doesn't stop. You can turn him off in Settings.
 
+## Unlock the bulk machine
+ 
+Pant **750 bottles and cans** in total to break open the second machine, which takes your whole bag at once. Your inventory bar shows each item and what it is worth (click one to drop it). The leaderboard above Gröna Boden shows how you compare with the Pant Legend.
+
 ## Controls
 
 | Action | Input |
