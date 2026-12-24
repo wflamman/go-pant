@@ -1,6 +1,6 @@
 # GO-Pant
 
-## ▶️ [Play GO-Pant here](https://YOUR-USERNAME.github.io/go-pant/)
+## ▶️ [Play GO-Pant here](https://wflamman.github.io/go-pant/)
 
 Runs in your desktop browser. Nothing to install.
 
